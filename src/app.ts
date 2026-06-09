@@ -1,7 +1,7 @@
 import express, { Request, Response, response } from "express"
 import cors from "cors"
 import MessageResponse from "./interfaces/message-response"
-import apiRouter from "./api/index"
+import apiRouter from "./features/index"
 import morgan from "morgan"
 import helmet from "helmet"
 import * as middlewares from "./middlewares"
